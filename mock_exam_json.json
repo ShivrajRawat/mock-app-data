@@ -1,0 +1,260 @@
+{
+  "examTitle": "JEE Main 2023",
+  "date": "April 15",
+  "time": "Shift 2",
+  "sections": [
+    {
+      "name": "Mathematics",
+      "questions": [
+        {
+          "id": 1,
+          "question_text": "Let S be the set of all \\( (\\lambda, \\mu) \\) for which the vectors \\( \\lambda\\mathbf{i} - \\mathbf{j} + \\mathbf{k} \\), \\( 2\\mathbf{i} + \\mathbf{j} + \\mu\\mathbf{k} \\) and \\( 3\\mathbf{i} - 4\\mathbf{j} + 5\\mathbf{k} \\), where \\( \\lambda - \\mu = 5 \\), are coplanar, then \\( \\sum_{(\\lambda,\\mu)\\in S} 80(\\lambda^2 + \\mu^2) \\) is equal to:",
+          "options": {
+            "A": "2210",
+            "B": "2130",
+            "C": "2290",
+            "D": "2370"
+          },
+          "multiple": true,
+          "answer_option": ["B", "C"],
+          "answer_text": "2130 and 2290"
+        },
+        {
+          "id": 2,
+          "question_text": "Let the determinant of a square matrix A of order m be \\( m - n \\), where m and n satisfy \\( 4m + n = 22 \\) and \\( 17m + 4n = 93 \\). If \\( \\det(n \\operatorname{adj}(\\operatorname{adj}(mA))) = 3^a 5^b 6^c \\), then \\( a + b + c \\) is equal to:",
+          "options": {
+            "1": "84",
+            "2": "96",
+            "3": "101",
+            "4": "109"
+          },
+          "answer_option": "2",
+          "answer_text": "96"
+        },
+        {
+          "id": 3,
+          "question_text": "If \\( (\\alpha, \\beta) \\) is the orthocenter of the triangle ABC with vertices \\( A(3, -7) \\), \\( B(-1, 2) \\) and \\( C(4, 5) \\), then \\( 9\\alpha - 6\\beta + 60 \\) is equal to:",
+          "options": {
+            "1": "25",
+            "2": "35",
+            "3": "30",
+            "4": "40"
+          },
+          "answer_option": "1",
+          "answer_text": "25"
+        },
+        {
+          "id": 4,
+          "question_text": "Let ABCD be a quadrilateral. If E and F are the mid points of the diagonals AC and BD respectively and \\( (\\vec{AB} - \\vec{AD}) + (\\vec{CB} - \\vec{CD}) = k\\vec{FE} \\), then \\( k \\) is equal to:",
+          "options": {
+            "1": "4",
+            "2": "-2",
+            "3": "2",
+            "4": "-4"
+          },
+          "answer_option": "4",
+          "answer_text": "-4"
+        },
+        {
+          "id": 5,
+          "question_text": "Let the foot of perpendicular of the point \\( P(3, -2, -9) \\) on the plane passing through the points \\( (-1, -2, -3), (9, 3, 4), (9, -2, 1) \\) be \\( Q(\\alpha, \\beta, \\gamma) \\). Then the distance of Q from the origin is:",
+          "options": {
+            "1": "\\( \\sqrt{42} \\)",
+            "2": "\\( \\sqrt{38} \\)",
+            "3": "\\( \\sqrt{35} \\)",
+            "4": "\\( \\sqrt{29} \\)"
+          },
+          "answer_option": "1",
+          "answer_text": "\\( \\sqrt{42} \\)"
+        },
+        {
+          "id": 6,
+          "question_text": "The number of common tangents, to the circles \\( x^2 + y^2 - 18x - 15y + 131 = 0 \\) and \\( x^2 + y^2 - 6x - 6y - 7 = 0 \\), is:",
+          "options": {
+            "1": "3",
+            "2": "1",
+            "3": "4",
+            "4": "2"
+          },
+          "answer_option": "1",
+          "answer_text": "3"
+        },
+        {
+          "id": 7,
+          "question_text": "The total number of three-digit numbers, divisible by 3, which can be formed using the digits 1, 3, 5, 8, if repetition of digits is allowed, is:",
+          "options": {
+            "1": "21",
+            "2": "20",
+            "3": "22",
+            "4": "18"
+          },
+          "answer_option": "3",
+          "answer_text": "22"
+        },
+        {
+          "id": 8,
+          "question_text": "If the set of values of \\( \\operatorname{Re}\\left(\\frac{2z-2i}{8i-z}\\right) \\) where \\( z=x+iy \\) and the point \\( (x,y) \\) lies on the line \\( 2x+y=8 \\), is the interval \\( (\\alpha, \\beta] \\), then \\( 24(\\beta - \\alpha) \\) is equal to:",
+          "options": {
+            "1": "36",
+            "2": "27",
+            "3": "30",
+            "4": "42"
+          },
+          "answer_option": "3",
+          "answer_text": "30"
+        },
+        {
+          "id": 9,
+          "question_text": "Let \\( p(x) \\) be a polynomial such that \\( p(x) = (a + bx + cx^2)^{10} \\) where \\( a, b, c \\in \\mathbb{N} \\). If the coefficient of \\( x \\) is 20 and the coefficient of \\( x^2 \\) is 210, then \\( 2(a + b + c) \\) is equal to:",
+          "options": {
+            "1": "6",
+            "2": "15",
+            "3": "12",
+            "4": "8"
+          },
+          "answer_option": "3",
+          "answer_text": "12"
+        },
+        {
+          "id": 10,
+          "question_text": "The number of real roots of the equation \\( x|x| - 5|x + 2| + 6 = 0 \\), is:",
+          "options": {
+            "1": "5",
+            "2": "4",
+            "3": "6",
+            "4": "3"
+          },
+          "answer_option": "4",
+          "answer_text": "3"
+        },
+        {
+          "id": 11,
+          "question_text": "Let \\( f(x) = \\int \\frac{dx}{(3x^2+4)\\sqrt{4-3x^2}} \\) for \\( |x|<\\frac{2}{\\sqrt{3}} \\). If \\( f(0) = 0 \\) and \\( f(1) = \\frac{1}{\\alpha} \\tan^{-1}(\\beta) \\), then \\( \\alpha^2 + \\beta^2 \\) is equal to _______.",
+          "options": {},
+          "answer_option": "",
+          "answer_text": "28"
+        }
+      ]
+    },
+    {
+      "name": "Physics",
+      "questions": [
+        {
+          "id": 31,
+          "question_text": "A block of mass M is attached to a lower end of a vertical spring. The spring is hung from a ceiling and has force constant value k. The mass is released from rest with the spring initially unstretched. The maximum extension produced in the length of the spring will be:",
+          "options": {
+            "1": "Mg/k",
+            "2": "2Mg/k",
+            "3": "4Mg/k",
+            "4": "Mg/2k"
+          },
+          "answer_option": "2"
+        },
+        {
+          "id": 32,
+          "question_text": "The ratio of the radii of gyration of a circular disc to that of a circular ring, each of same mass and radius, around their respective axes is",
+          "options": {
+            "1": "1 : \\(\\sqrt{2}\\)",
+            "2": "\\(\\sqrt{3}\\) : 2",
+            "3": "1 : 2",
+            "4": "2 : 1"
+          },
+          "answer_option": "1"
+        },
+        {
+          "id": 33,
+          "question_text": "The velocity of a small ball of mass M and density d, when dropped in a container filled with glycerine becomes constant after some time. If the density of glycerine is d/2, then the viscous force acting on the ball will be:",
+          "options": {
+            "1": "Mg/2",
+            "2": "Mg",
+            "3": "3Mg/2",
+            "4": "2Mg"
+          },
+          "answer_option": "1"
+        },
+        {
+          "id": 34,
+          "question_text": "A body weighs 200 N on the surface of the earth. How much will it weigh half way down to the centre of the earth?",
+          "options": {
+            "1": "100 N",
+            "2": "150 N",
+            "3": "200 N",
+            "4": "250 N"
+          },
+          "answer_option": "1"
+        },
+        {
+          "id": 35,
+          "question_text": "The kinetic energies of a planet in an elliptical orbit about the Sun, at positions A, B and C are \\(K_A, K_B\\) and \\(K_C\\) respectively. AC is the major axis and SB is perpendicular to AC at the position of the Sun S. Then:",
+          "options": {
+            "1": "\\(K_A < K_B < K_C\\)",
+            "2": "\\(K_A > K_B > K_C\\)",
+            "3": "\\(K_B > K_A > K_C\\)",
+            "4": "\\(K_B < K_A < K_C\\)"
+          },
+          "answer_option": "2"
+        }
+      ]
+    },
+    {
+      "name": "Chemistry",
+      "questions": [
+        {
+          "id": 61,
+          "question_text": "Which of the following is a monomer for a high-density polymer?",
+          "options": {
+            "1": "Ethene",
+            "2": "Propylene",
+            "3": "Styrene",
+            "4": "Vinyl chloride"
+          },
+          "answer_option": "1"
+        },
+        {
+          "id": 62,
+          "question_text": "The correct order of increasing bond angles in the following species is:",
+          "options": {
+            "1": "\\(Cl_2O < ClO_2 < ClO_2^-\\)",
+            "2": "\\(ClO_2 < Cl_2O < ClO_2^-\\)",
+            "3": "\\(Cl_2O < ClO_2^- < ClO_2\\)",
+            "4": "\\(ClO_2^- < Cl_2O < ClO_2\\)"
+          },
+          "answer_option": "4"
+        },
+        {
+          "id": 63,
+          "question_text": "In which of the following options the order of arrangement does not agree with the variation of property indicated against it?",
+          "options": {
+            "1": "I < Br < Cl < F (increasing electron gain enthalpy)",
+            "2": "Li < Na < K < Rb (increasing metallic radius)",
+            "3": "\\(Al^{3+} < Mg^{2+} < Na^+ < F^-\\) (increasing ionic size)",
+            "4": "B < C < N < O (increasing first ionisation enthalpy)"
+          },
+          "answer_option": "1"
+        },
+        {
+          "id": 64,
+          "question_text": "Which of the following is an amphoteric hydroxide?",
+          "options": {
+            "1": "\\(Be(OH)_2\\)",
+            "2": "\\(Sr(OH)_2\\)",
+            "3": "\\(Ca(OH)_2\\)",
+            "4": "\\(Mg(OH)_2\\)"
+          },
+          "answer_option": "1"
+        },
+        {
+          "id": 65,
+          "question_text": "What is the hybridisation of the central atom in \\(XeF_4\\)?",
+          "options": {
+            "1": "sp3",
+            "2": "sp3d",
+            "3": "sp3d2",
+            "4": "sp3d3"
+          },
+          "answer_option": "3"
+        }
+      ]
+    }
+  ]
+}
